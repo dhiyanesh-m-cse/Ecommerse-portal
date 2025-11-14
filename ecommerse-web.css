@@ -1,0 +1,73 @@
+body {
+width: 250px;
+background: #fff;
+padding: 20px;
+border-radius: 8px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+
+/* Contact Form */
+.contact {
+padding: 60px 20px;
+text-align: center;
+}
+.contact-form {
+width: 100%;
+max-width: 500px;
+margin: auto;
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+.contact-form input,
+.contact-form textarea {
+padding: 12px;
+border-radius: 5px;
+border: 1px solid #ccc;
+width: 100%;
+font-size: 16px;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+outline: none;
+border-color: #ff6f61;
+}
+.contact-form button {
+padding: 12px;
+background: #ff6f61;
+color: #fff;
+border: none;
+border-radius: 5px;
+font-size: 18px;
+cursor: pointer;
+transition: 0.3s;
+}
+.contact-form button:hover {
+background: #e65b50;
+}
+
+
+/* Footer */
+footer {
+text-align: center;
+padding: 20px;
+background: #222;
+color: #fff;
+}
+
+
+/* Responsive (Media Query) */
+@media(max-width: 768px) {
+.nav-links {
+flex-direction: column;
+gap: 10px;
+}
+
+
+.testimonial-box {
+float: none;
+width: 100%;
+margin-top: 20px;
+}
+}
